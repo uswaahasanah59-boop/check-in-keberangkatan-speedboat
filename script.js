@@ -14,25 +14,15 @@ const BOATS = [
 
 let currentBoat = BOATS[0];
 let seatStates = {};
-let selectedSeat = null;
 
-// Inisialisasi status kursi 1..28 tiap kapal
 BOATS.forEach((boat) => {
     seatStates[boat] = Array(28).fill("empty"); // empty | booked | checked
 });
 
 // =====================================================
-// STICKY HEADER & SCROLL TO TOP
+// NAVIGASI & SCROLL
 // =====================================================
 const publicHeader = document.getElementById("publicHeader");
-window.addEventListener("scroll", () => {
-    if (!publicHeader) return;
-    if (window.scrollY > 30) {
-        publicHeader.classList.add("scrolled");
-    } else {
-        publicHeader.classList.remove("scrolled");
-    }
-});
 
 function scrollToTop() {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -48,57 +38,6 @@ function scrollToSection(id) {
     }, 60);
 }
 
-// =====================================================
-// SCROLL REVEAL (IntersectionObserver + GSAP)
-// =====================================================
-function initScrollReveal() {
-    const revealItems = document.querySelectorAll(".reveal-up");
-
-    if ("IntersectionObserver" in window) {
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("is-visible");
-                    }
-                });
-            },
-            { threshold: 0.14 }
-        );
-        revealItems.forEach((el) => observer.observe(el));
-    } else {
-        revealItems.forEach((el) => el.classList.add("is-visible"));
-    }
-
-    if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
-        gsap.registerPlugin(ScrollTrigger);
-    }
-}
-
-// =====================================================
-// MAGNETIC BUTTON EFFECT
-// =====================================================
-function initMagneticButtons() {
-    const buttons = document.querySelectorAll(".magnetic-btn");
-    const strength = 0.28; // kekuatan tarikan magnet
-
-    buttons.forEach((btn) => {
-        btn.addEventListener("mousemove", (e) => {
-            const rect = btn.getBoundingClientRect();
-            const relX = e.clientX - (rect.left + rect.width / 2);
-            const relY = e.clientY - (rect.top + rect.height / 2);
-            btn.style.transform = `translate(${relX * strength}px, ${relY * strength}px) scale(1.03)`;
-        });
-
-        btn.addEventListener("mouseleave", () => {
-            btn.style.transform = "translate(0px, 0px) scale(1)";
-        });
-    });
-}
-
-// =====================================================
-// NAVIGASI SCREEN & LOADER
-// =====================================================
 function showScreen(screenId) {
     document.querySelectorAll(".screen").forEach((s) => s.classList.remove("active"));
     const target = document.getElementById(screenId);
@@ -180,10 +119,6 @@ function logout() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    initScrollReveal();
-    initMagneticButtons();
-
-    // Isi dropdown & daftar armada
     const publicSelect = document.getElementById("publicBoatSelect");
     const boatListContainer = document.getElementById("boatListContainer");
 
@@ -192,7 +127,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     if (boatListContainer) {
         boatListContainer.innerHTML = BOATS.map(
-            (b) => `<button type="button" class="boat-btn magnetic-btn" onclick="selectBoat('${b}')">${b}</button>`
+            (b) => `<button type="button" class="boat-btn" onclick="selectBoat('${b}')">${b}</button>`
         ).join("");
     }
 
