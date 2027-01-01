@@ -34,7 +34,7 @@
     <span id="pageLoaderText">Memuat halaman...</span>
 </div>
 
-<!-- ================= HEADER GLOBAL BAUHAUS (STICKY) ================= -->
+<!-- ================= HEADER GLOBAL BAUHAUS ================= -->
 <header id="publicHeader" class="lp-header">
     <div class="lp-logos">
         <img src="polnes.png" alt="Logo Polnes" onerror="this.style.display='none'">
@@ -45,7 +45,7 @@
         <button type="button" class="lp-nav-btn" data-nav="info" onclick="scrollToSection('section-info')">INFORMASI</button>
         <button type="button" class="lp-nav-btn" data-nav="about" onclick="scrollToSection('section-about')">ABOUT</button>
         <button type="button" class="lp-nav-btn" data-nav="seats" onclick="goToSeatMap()">DENAH KURSI</button>
-        <button type="button" class="lp-nav-btn nav-login-cta magnetic-btn" data-nav="login" onclick="navigateWithLoading('screen-login', 'Memuat halaman Login...')">LOGIN</button>
+        <button type="button" class="lp-nav-btn nav-login-cta" data-nav="login" onclick="navigateWithLoading('screen-login', 'Memuat halaman Login...')">LOGIN</button>
     </nav>
     <div class="lp-hamburger-box">
         <button type="button" class="lp-hamburger" onclick="toggleLpDrawer()" aria-label="Buka menu">
@@ -61,20 +61,20 @@
         <!-- BAGIAN 1: JUDUL / HERO -->
         <div id="section-home" class="lp-section lp-hero-section">
             <div class="lp-hero-inner">
-                <div class="bauhaus-badge reveal-up">
+                <div class="bauhaus-badge">
                     <span class="bh-dot yellow"></span>
                     <span>SIAP MELAYANI ANDA DENGAN SEPENUH HATI</span>
                 </div>
 
-                <img src="hero-dermaga.jpg" alt="Dermaga Mahakam Ilir" class="bh-hero-photo reveal-up">
+                <img src="hero-dermaga.jpg" alt="" class="bh-hero-photo">
 
-                <h1 class="lp-hero-title split-words reveal-up">LAYANAN CHECK IN SPEEDBOAT SAMARINDA – MELAK</h1>
-                <p class="lp-hero-sub split-words reveal-up">Sistem manifest tiket kursi real-time berbasis IoT, ESP32, dan Scanner GM66 untuk keberangkatan yang lebih cepat, tertib, dan akurat.</p>
+                <h1 class="lp-hero-title split-words">LAYANAN CHECK IN SPEEDBOAT SAMARINDA – MELAK</h1>
+                <p class="lp-hero-sub split-words">Sistem manifest tiket kursi real-time berbasis IoT, ESP32, dan Scanner GM66 untuk keberangkatan yang lebih cepat, tertib, dan akurat.</p>
 
-                <div class="lp-hero-actions reveal-up">
-                    <button type="button" class="bh-btn bh-btn-primary magnetic-btn" onclick="scrollToSection('section-info')">Lihat Informasi ↓</button>
-                    <button type="button" class="bh-btn bh-btn-yellow magnetic-btn" onclick="goToSeatMap()">Cek Denah Kursi</button>
-                    <button type="button" class="bh-btn bh-btn-outline magnetic-btn" onclick="navigateWithLoading('screen-login', 'Memuat halaman Login...')">Login Petugas</button>
+                <div class="lp-hero-actions">
+                    <button type="button" class="bh-btn bh-btn-primary" onclick="scrollToSection('section-info')">Lihat Informasi ↓</button>
+                    <button type="button" class="bh-btn bh-btn-yellow" onclick="goToSeatMap()">Cek Denah Kursi</button>
+                    <button type="button" class="bh-btn bh-btn-outline" onclick="navigateWithLoading('screen-login', 'Memuat halaman Login...')">Login Petugas</button>
                 </div>
             </div>
         </div>
@@ -82,13 +82,13 @@
         <!-- BAGIAN 2: INFORMASI & KEBERANGKATAN -->
         <div id="section-info" class="lp-section">
             <div class="lp-container">
-                <div class="bh-section-header reveal-up">
+                <div class="bh-section-header">
                     <span class="bh-tag">HALAMAN 02</span>
                     <h2 class="split-words">INFORMASI &amp; JADWAL KEBERANGKATAN</h2>
                 </div>
 
                 <div class="bh-info-grid">
-                    <div class="bh-card bh-card-white reveal-up">
+                    <div class="bh-card bh-card-white">
                         <div class="bh-card-stripe blue"></div>
                         <h3>Ringkasan Layanan</h3>
                         <p>Selamat datang di sistem check-in tiket keberangkatan speedboat rute <b>Samarinda – Melak</b>. Seluruh menu di atas saling terhubung untuk memudahkan penumpang maupun petugas dermaga.</p>
@@ -110,7 +110,7 @@
                     </div>
 
                     <!-- FITUR + ANIMASI LOTTIE LOOP PELAN -->
-                    <div class="bh-card bh-card-softblue reveal-up">
+                    <div class="bh-card bh-card-softblue">
                         <div class="bh-card-stripe yellow"></div>
                         <h3>Fitur Utama Sistem</h3>
                         <div class="lottie-box">
@@ -122,8 +122,8 @@
                             <li><b>Rekap Excel Harian:</b> Petugas dapat mengekspor manifest keberangkatan per tanggal dalam satu klik.</li>
                         </ul>
                         <div class="bh-btn-group">
-                            <button type="button" class="bh-btn bh-btn-primary sm magnetic-btn" onclick="goToSeatMap()">Buka Denah Kursi</button>
-                            <button type="button" class="bh-btn bh-btn-outline-dark sm magnetic-btn" onclick="scrollToSection('section-about')">Tentang Perangkat →</button>
+                            <button type="button" class="bh-btn bh-btn-primary sm" onclick="goToSeatMap()">Buka Denah Kursi</button>
+                            <button type="button" class="bh-btn bh-btn-outline-dark sm" onclick="scrollToSection('section-about')">Tentang Perangkat →</button>
                         </div>
                     </div>
                 </div>
@@ -133,53 +133,53 @@
         <!-- BAGIAN 3: ABOUT / TENTANG PERANGKAT -->
         <div id="section-about" class="lp-section">
             <div class="lp-container">
-                <div class="bh-section-header reveal-up">
+                <div class="bh-section-header">
                     <span class="bh-tag yellow-tag">HALAMAN 03</span>
                     <h2 class="split-words">TENTANG PERANGKAT &amp; SISTEM</h2>
                 </div>
 
                 <!-- Galeri foto perangkat rapat & rapi di atas kertas putih -->
-                <div class="bh-device-gallery bh-paper-card reveal-up">
+                <div class="bh-device-gallery bh-paper-card">
                     <img src="perangkat-1.jpg" alt="Perangkat IoT 1" class="bh-device-photo">
                     <img src="perangkat-2.png" alt="Perangkat IoT 2" class="bh-device-photo">
                 </div>
 
                 <!-- Foto screenshot software di atas kertas putih -->
-                <div class="bh-paper-card reveal-up">
+                <div class="bh-paper-card">
                     <img src="software-3.jpg" alt="Tampilan Software Check-In" class="bh-screenshot-wide">
                 </div>
 
                 <div class="bh-about-grid">
-                    <div class="bh-card bh-card-white reveal-up">
+                    <div class="bh-card bh-card-white">
                         <div class="bh-geo-icon blue-box">01</div>
                         <h3>ESP32 + Scanner GM66</h3>
                         <p>Perangkat keras membaca kode QR pada tiket penumpang secara cepat lalu mengirim data validasi ke broker MQTT real-time.</p>
                     </div>
-                    <div class="bh-card bh-card-white reveal-up">
+                    <div class="bh-card bh-card-white">
                         <div class="bh-geo-icon yellow-box">02</div>
                         <h3>Server MQTT Real-Time</h3>
                         <p>Menghubungkan loket, petugas dermaga, dan layar penumpang secara instan melalui protokol MQTT berbasis cloud.</p>
                     </div>
-                    <div class="bh-card bh-card-white reveal-up">
+                    <div class="bh-card bh-card-white">
                         <div class="bh-geo-icon red-box">03</div>
                         <h3>Akses Terintegrasi</h3>
-                        <p>Petugas cukup masuk melalui halaman Login untuk mengelola 8 jenis speedboat, riwayat keberangkatan, dan export Excel.</p>
+                        <p>Petugas cukup masuk melalui halaman Login untuk mengelola 8 armada speedboat, riwayat keberangkatan, dan export Excel.</p>
                     </div>
-                    <div class="bh-card bh-card-white reveal-up">
+                    <div class="bh-card bh-card-white">
                         <div class="bh-geo-icon red-box">04</div>
                         <h3>Software Terintegrasi</h3>
                         <p>Bisa melakukan scanner menggunakan perangkat mobile handphone dan pembacaan melalui upload file QR Code.</p>
                     </div>
                 </div>
 
-                <div class="bh-cta-banner reveal-up">
+                <div class="bh-cta-banner">
                     <div>
                         <h3 class="split-words">Siap melakukan check-in keberangkatan hari ini?</h3>
-                        <p>Masuk ke panel operasional petugas atau pantau denah kursi secara langsung.</p>
+                        <p>Masuk ke panel operasional petugas atau pantau denah kursi armada secara langsung.</p>
                     </div>
                     <div class="bh-btn-group">
-                        <button type="button" class="bh-btn bh-btn-yellow magnetic-btn" onclick="navigateWithLoading('screen-login', 'Memuat halaman Login...')">Masuk Petugas →</button>
-                        <button type="button" class="bh-btn bh-btn-white magnetic-btn" onclick="scrollToTop()">↑ Kembali ke Atas</button>
+                        <button type="button" class="bh-btn bh-btn-yellow" onclick="navigateWithLoading('screen-login', 'Memuat halaman Login...')">Masuk Petugas →</button>
+                        <button type="button" class="bh-btn bh-btn-white" onclick="scrollToTop()">↑ Kembali ke Atas</button>
                     </div>
                 </div>
             </div>
@@ -205,7 +205,7 @@
         <div class="content-pad">
             <div class="card">
                 <label for="publicBoatSelect" style="display:block; font-size:13px; font-weight:700; margin-bottom:8px;">
-                    Pilih Speedboat Yang Akan Berangkat:
+                    Pilih Armada Speedboat:
                 </label>
                 <select id="publicBoatSelect" onchange="switchPublicBoat(this.value)" class="select-input"></select>
                 <div class="small" style="margin-top:8px;">
@@ -254,7 +254,7 @@
                 <div class="login-brand-sub">DERMAGA MAHAKAM ILIR</div>
             </div>
         </div>
-        <button type="button" class="help-pill-btn magnetic-btn" onclick="showToast('Petunjuk akun: username petugas, sandi dermaga123')">
+        <button type="button" class="help-pill-btn" onclick="showToast('Petunjuk akun: username petugas, sandi dermaga123')">
             <span>Pusat bantuan</span>
         </button>
     </header>
@@ -317,7 +317,7 @@
                         </label>
                         <button type="button" class="forgot-link" onclick="quickGuestAccess()">Masuk tanpa kata sandi?</button>
                     </div>
-                    <button type="submit" class="btn-login-submit magnetic-btn">
+                    <button type="submit" class="btn-login-submit">
                         <span>Masuk</span> →
                     </button>
                 </form>
@@ -357,7 +357,7 @@
                     <div class="card">
                         <h3 style="margin-bottom:8px;">Panduan Petugas</h3>
                         <p class="small" style="margin:0; line-height:1.6;">
-                            Pilih nama speedboat di panel sebelah kanan sesuai tiket penumpang. Setiap speedboat memiliki 27 atau kursi dengan pembaruan status real-time melalui server MQTT.
+                            Pilih nama armada speedboat di panel sebelah kanan sesuai tiket penumpang. Setiap armada memiliki 28 kursi dengan pembaruan status real-time melalui server MQTT.
                         </p>
                     </div>
                 </div>
@@ -419,8 +419,8 @@
                     <h3 style="margin-bottom:12px;">Kamera &amp; Scanner Boarding</h3>
                     <div id="reader"></div>
                     <div class="btn-row">
-                        <button id="startCamera" type="button" class="btn btn-sm magnetic-btn">Mulai kamera HP</button>
-                        <label for="fileScan" class="btn btn-outline btn-sm magnetic-btn" style="margin:0;">Upload gambar QR</label>
+                        <button id="startCamera" type="button" class="btn btn-sm">Mulai kamera HP</button>
+                        <label for="fileScan" class="btn btn-outline btn-sm" style="margin:0;">Upload gambar QR</label>
                         <input type="file" id="fileScan" accept="image/*" style="display:none;">
                     </div>
                     <div id="result" class="status-box" style="margin-top:auto;">
@@ -464,7 +464,7 @@
                     <div class="progress-track">
                         <div id="progressFill" class="progress-fill"></div>
                     </div>
-                    <button type="button" onclick="resetData()" class="btn magnetic-btn">Speedboat Telah Berangkat →</button>
+                    <button type="button" onclick="resetData()" class="btn">Speedboat Telah Berangkat →</button>
                     <div class="small" style="text-align:center; margin-top:8px;">Reset boarding dan simpan ke riwayat.</div>
                 </div>
 
@@ -473,7 +473,7 @@
                     <div id="historyList" style="max-height:170px; overflow-y:auto;"></div>
                     <div class="export-row">
                         <input type="date" id="exportDate" class="date-input">
-                        <button type="button" onclick="exportDailyExcel()" class="btn btn-sm magnetic-btn" style="flex:1.1;">Export Excel</button>
+                        <button type="button" onclick="exportDailyExcel()" class="btn btn-sm" style="flex:1.1;">Export Excel</button>
                     </div>
                     <button type="button" onclick="clearHistory()" class="btn btn-muted btn-sm">Bersihkan riwayat kapal ini</button>
                 </div>
@@ -495,9 +495,9 @@
             <p class="ticket-footer">Tunjukkan QR Code ini kepada petugas saat menaiki kapal.</p>
         </div>
         <div class="flex-gap">
-            <button type="button" onclick="downloadTicket()" class="btn btn-sm magnetic-btn" style="flex:1;">Simpan</button>
-            <button type="button" onclick="copyTicketText()" class="btn btn-outline btn-sm magnetic-btn" style="flex:1;">Salin</button>
-            <button type="button" onclick="cancelSelectedSeat()" class="btn btn-sm magnetic-btn" style="background:var(--danger); flex:1;">Batal</button>
+            <button type="button" onclick="downloadTicket()" class="btn btn-sm" style="flex:1;">Simpan</button>
+            <button type="button" onclick="copyTicketText()" class="btn btn-outline btn-sm" style="flex:1;">Salin</button>
+            <button type="button" onclick="cancelSelectedSeat()" class="btn btn-sm" style="background:var(--danger); flex:1;">Batal</button>
             <button type="button" onclick="closePrint()" class="btn btn-muted btn-sm" style="width:100%;">Tutup</button>
         </div>
     </div>
